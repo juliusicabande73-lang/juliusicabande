@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio - Julius Icabande</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="container nav-container">
+      <a href="#" class="logo"><span id="logo-text"></span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#tech">Tech Stack</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="home" class="hero container">
+    <div class="hero-wrapper">
+      <div class="hero-content">
+        <div class="hero-sub reveal">Creative Developer</div>
+        <h1 class="reveal glow">Julius <span>I.</span></h1>
+        <p class="hero-desc reveal">
+          I design & build minimal, high‑performance digital experiences.
+          Obsessed with dark mode, clean code and subtle motion.
+        </p>
+        <div class="btn-group reveal">
+          <a href="#tech" class="btn btn-primary">My stack <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-photo reveal">
+        <div class="photo-frame">
+          <img 
+            src="/9ed30990-d64f-41e6-abf5-9e2e2f8de952.jpg"
+            alt="Julius – profile photo"
+            loading="lazy"
+          >
+        </div>
+        <div class="photo-hint">// dev julius</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section container">
+    <h2 class="reveal">About</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          Hi, I'm <strong>Julius</strong> — an aspiring Web Developer and BS Information Technology student who enjoys creating digital experiences and building useful systems through technology.
+          Programming is one of the most enjoyable hobbies for me. This includes developing projects with neat and easy to use interface design all the way up to applications. I constantly improve my programming techniques using such languages as HTML, CSS, Python, Java.
+        </p>
+        <p>
+          With a strong foundation in <strong>HTML, CSS, and Java</strong>, I bring ideas to life
+          with clean animations and thoughtful micro‑interactions.
+        </p>
+      </div>
+      <div class="reveal">
+        <div class="skill-list">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3 / Sass</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Figma</span>
+          <span class="skill-tag">GSAP</span>
+          <span class="skill-tag">UI/UX</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tech" class="section container">
+    <h2 class="reveal">Tech stack</h2>
+    <div class="tech-stack-grid">
+      <div class="tech-card reveal">
+        <div class="tech-header">
+          <div class="tech-icon"><i class="fab fa-html5"></i></div>
+          <div class="tech-percent">45<span>%</span></div>
+        </div>
+        <div class="tech-name">HTML5</div>
+        <div class="progress-container">
+          <div class="progress-bar" data-width="45"></div>
+        </div>
+        <div class="tech-desc">Semantic markup, accessibility, and structure for the modern web.</div>
+      </div>
+
+      <div class="tech-card reveal">
+        <div class="tech-header">
+          <div class="tech-icon"><i class="fab fa-css3-alt"></i></div>
+          <div class="tech-percent">50<span>%</span></div>
+        </div>
+        <div class="tech-name">CSS3</div>
+        <div class="progress-container">
+          <div class="progress-bar" data-width="50"></div>
+        </div>
+        <div class="tech-desc">Responsive layouts, animations, and pixel‑perfect dark interfaces.</div>
+      </div>
+
+      <div class="tech-card reveal">
+        <div class="tech-header">
+          <div class="tech-icon"><i class="fab fa-js"></i></div>
+          <div class="tech-percent">30<span>%</span></div>
+        </div>
+        <div class="tech-name">JavaScript</div>
+        <div class="progress-container">
+          <div class="progress-bar" data-width="30"></div>
+        </div>
+        <div class="tech-desc">Interactive behaviour, smooth effects, and dynamic experiences.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section container">
+    <h2 class="reveal">Let's connect</h2>
+    <div class="contact-content reveal">
+      <a href="mailto:juliusicabande73@gmail.com" class="contact-email">juliusicabande73@gmail.com</a>
+      <div class="social-links">
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Julius Icabande — crafted in the dark.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      const logoText = document.getElementById('logo-text');
+      const fullText = 'Julius Icabande';
+      let index = 0;
+      let deleting = false;
+
+      function typeLoop() {
+        if (!deleting) {
+          index++;
+          logoText.textContent = fullText.slice(0, index);
+          if (index === fullText.length) {
+            deleting = true;
+            setTimeout(typeLoop, 2000);
+            return;
+          }
+          setTimeout(typeLoop, 110);
+        } else {
+          index--;
+          logoText.textContent = fullText.slice(0, index);
+          if (index === 0) {
+            deleting = false;
+            setTimeout(typeLoop, 700);
+            return;
+          }
+          setTimeout(typeLoop, 55);
+        }
+      }
+
+      typeLoop();
+
+      const reveals = document.querySelectorAll('.reveal');
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px',
+      });
+
+      reveals.forEach(el => observer.observe(el));
+
+      const progressBars = document.querySelectorAll('.progress-bar');
+      
+      const barObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const bar = entry.target;
+            const targetWidth = bar.getAttribute('data-width');
+            setTimeout(() => {
+              bar.style.width = targetWidth + '%';
+            }, 200);
+            barObserver.unobserve(bar);
+          }
+        });
+      }, { threshold: 0.3 });
+
+      progressBars.forEach(bar => barObserver.observe(bar));
+
+      if (window.matchMedia('(pointer: fine)').matches) {
+        const cursorGlow = document.createElement('div');
+        cursorGlow.style.position = 'fixed';
+        cursorGlow.style.width = '400px';
+        cursorGlow.style.height = '400px';
+        cursorGlow.style.borderRadius = '50%';
+        cursorGlow.style.background = 'radial-gradient(circle, rgba(255,255,255,0.025) 0%, rgba(255,255,255,0) 65%)';
+        cursorGlow.style.pointerEvents = 'none';
+        cursorGlow.style.zIndex = '9999';
+        cursorGlow.style.transform = 'translate(-50%, -50%)';
+        cursorGlow.style.willChange = 'transform';
+        cursorGlow.style.transition = 'opacity 0.5s';
+        cursorGlow.style.opacity = '0';
+        document.body.appendChild(cursorGlow);
+
+        let mouseX = 0, mouseY = 0;
+        let glowX = 0, glowY = 0;
+        let isMoving = false;
+
+        window.addEventListener('mousemove', (e) => {
+          mouseX = e.clientX;
+          mouseY = e.clientY;
+          if (!isMoving) {
+            cursorGlow.style.opacity = '1';
+            isMoving = true;
+          }
+          glowX += (mouseX - glowX) * 0.12;
+          glowY += (mouseY - glowY) * 0.12;
+          cursorGlow.style.transform = `translate(${glowX}px, ${glowY}px) translate(-50%, -50%)`;
+        });
+
+        window.addEventListener('mouseleave', () => {
+          cursorGlow.style.opacity = '0';
+          isMoving = false;
+        });
+
+        function animateGlow() {
+          if (isMoving) {
+            glowX += (mouseX - glowX) * 0.12;
+            glowY += (mouseY - glowY) * 0.12;
+            cursorGlow.style.transform = `translate(${glowX}px, ${glowY}px) translate(-50%, -50%)`;
+          }
+          requestAnimationFrame(animateGlow);
+        }
+        animateGlow();
+      }
+
+      const buttons = document.querySelectorAll('.btn');
+      buttons.forEach(btn => {
+        btn.addEventListener('mousedown', () => {
+          btn.style.transform = 'scale(0.97)';
+        });
+        btn.addEventListener('mouseup', () => {
+          btn.style.transform = '';
+        });
+        btn.addEventListener('mouseleave', () => {
+          btn.style.transform = '';
+        });
+      });
+
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const href = this.getAttribute('href');
+          if (href === '#') return;
+          const target = document.querySelector(href);
+          if (target) {
+            e.preventDefault();
+            const navHeight = document.querySelector('nav').offsetHeight;
+            const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight - 30;
+            window.scrollTo({
+              top: targetPosition,
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
